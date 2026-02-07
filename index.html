@@ -4,9 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Will you be my Valentine?</title>
+
   <!-- Confetti library -->
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
-<style>
+
+  <style>
     :root {
       --bg1: #ffd6e7;
       --bg2: #ffeef6;
@@ -124,10 +126,13 @@
       from { transform: scale(.96); opacity: 0; }
       to { transform: scale(1); opacity: 1; }
     }
+  </style>
 </head>
+
 <body>
   <canvas id="confettiCanvas"></canvas>
-<main class="card">
+
+  <main class="card">
     <!-- ANIMAL WITH HEART -->
     <svg class="art" viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg">
       <defs>
@@ -140,6 +145,7 @@
           <stop offset="1" stop-color="#ff1f68"/>
         </linearGradient>
       </defs>
+
       <path d="M250 50 C250 33 270 25 282 38
                C294 25 314 33 314 50
                C314 78 282 92 282 106
@@ -165,7 +171,7 @@
             fill="#ff7aa2"/>
     </svg>
 
-    <h1>Sammu will you be my valentine?</h1>
+    <h1>nirali will you be my valentine?</h1>
 
     <section class="button-zone" id="zone">
       <button id="yesBtn">Yes</button>
@@ -183,8 +189,9 @@
         alt="Fireworks"
       />
     </section>
-</main>
-<script>
+  </main>
+
+  <script>
     const zone = document.getElementById("zone");
     const yesBtn = document.getElementById("yesBtn");
     const noBtn = document.getElementById("noBtn");
@@ -290,5 +297,8 @@
       resizeConfettiCanvas();
       fullScreenConfetti();
     });
+  </script>
 </body>
 </html>
+
+
